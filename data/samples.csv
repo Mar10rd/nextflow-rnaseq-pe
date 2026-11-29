@@ -1,0 +1,7 @@
+fastq1,fastq2
+data/reads/hcc1395_normal_rep1_r1.fastq.gz,data/reads/hcc1395_normal_rep1_r2.fastq.gz
+data/reads/hcc1395_normal_rep2_r1.fastq.gz,data/reads/hcc1395_normal_rep2_r2.fastq.gz
+data/reads/hcc1395_normal_rep3_r1.fastq.gz,data/reads/hcc1395_normal_rep3_r2.fastq.gz
+data/reads/hcc1395_tumor_rep1_r1.fastq.gz,data/reads/hcc1395_tumor_rep1_r2.fastq.gz
+data/reads/hcc1395_tumor_rep2_r1.fastq.gz,data/reads/hcc1395_tumor_rep2_r2.fastq.gz
+data/reads/hcc1395_tumor_rep3_r1.fastq.gz,data/reads/hcc1395_tumor_rep3_r2.fastq.gz

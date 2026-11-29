@@ -1,0 +1,18 @@
+# Ignore all files and directories
+*
+
+# Repository files
+!.gitignore
+!README.md
+!LICENSE
+!get_data.sh
+!*.nf
+!*.config
+
+# Nextflow modules
+!/modules/
+!/modules/*.nf
+
+# Sample sheet
+!/data/
+!/data/samples.csv
