@@ -95,15 +95,20 @@ The script automatically:
 After successful execution, the data directory will contain:
 
 
-data/
-├── chr22.fa
-├── chr22.fna.gz
-├── chr22_index.tar.gz
-├── chr22_index.tar.gz.sha256
-├── reads/
-│   ├── practical.tar
-│   └── ...
-└── samples.csv
+.
+├── data
+│   ├── chr22_index.tar.gz
+│   └── samples.csv
+├── get_data.sh
+├── modules
+│   ├── fastqc_pe.nf
+│   ├── hisat2_align_pe.nf
+│   ├── multiqc.nf
+│   └── trim_galore_pe.nf
+├── nextflow.config
+└── rnaseq_pe.nf
+
+2 directories, 9 files
 
 No manual reference index construction is required.
 
